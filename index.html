@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Заявка покупателя · Комплект</title><meta name="theme-color" content="#f6f7f4">
+<link rel="icon" href="mark.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css">
+<script type="module" src="app.mjs"></script></head>
+<body>
+<header class="mast"><div class="wrap">
+<div class="brand"><img src="mark.svg" alt="" width="34" height="34">Комплект</div>
+<span class="subtitle">Кабинет покупателя</span>
+<button id="client" class="client" aria-haspopup="dialog" disabled><span class="avatar">УП</span><span class="org"></span><span data-icon="down"></span></button>
+</div></header>
+<main class="wrap">
+<div class="heading"><div class="name"><h1 id="title">Заявка</h1><button id="copy" aria-label="Скопировать номер заявки" title="Скопировать номер заявки" data-icon="copy"></button></div>
+<label class="demo"><span data-icon="switch"></span><span class="demoTitle">Сценарий</span><select id="state" aria-label="Сценарий просмотра"></select><span data-icon="down"></span></label></div>
+<section id="summary" aria-label="Состояние заявки" aria-live="polite"><div class="loading">Загружаем заявку…</div></section>
+<section class="goods" aria-labelledby="lines">
+<section id="dispatch" aria-label="Сроки отгрузки после оплаты" hidden></section>
+<div class="toolbar"><h2 id="lines">Состав заявки</h2>
+<div class="search"><span data-icon="search"></span><input type="search" name="search" placeholder="Название или артикул" aria-label="Найти по названию или артикулу" id="query"></div>
+<div class="filters" aria-label="Фильтр по статусу" role="group" id="filters"></div></div>
+<div class="sr" role="status" id="resultCount"></div><div id="list"></div>
+</section>
+<footer><span>Учебный кабинет · Вымышленные данные</span><button id="restore"><span data-icon="reset"></span>Исходная заявка</button></footer>
+</main>
+<dialog id="detail" aria-labelledby="drawerTitle"><div class="dialoghead"><h2 id="drawerTitle"></h2><button aria-label="Закрыть" data-icon="close" id="close"></button></div><div id="body"></div></dialog>
+<div role="status" class="toast" id="status"></div>
+</body></html>
